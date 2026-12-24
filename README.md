@@ -1,7 +1,7 @@
 # Ahmed Elgohary
 
 <p align="center">
-  <strong>Backend-Focused Full Stack Developer</strong>
+  <strong>Full Stack Developer</strong>
 </p>
 
 <p align="center">
