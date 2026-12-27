@@ -9,7 +9,7 @@
 
 Full Stack Developer specializing in **C#, ASP.NET Core, and Angular**. Interested in building reliable, maintainable applications with a focus on backend engineering, database design, and software architecture. -->
 
-**Full Stack Develope, building and contributing to software solutions.**
+**Full Stack Developer, building and contributing to software solutions.**
 
 `C#` · `.NET` · `JavaScript` · `Angular` · `SQL`
 
