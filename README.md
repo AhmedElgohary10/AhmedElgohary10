@@ -1,10 +1,19 @@
 # Ahmed Elgohary
 
-<p align="center">
+<!-- <p align="center">
   <strong>Full Stack Developer</strong>
-</p>
+</p> -->
 
-<p align="center">
+<!--
+### About
+
+Full Stack Developer specializing in **C#, ASP.NET Core, and Angular**. Interested in building reliable, maintainable applications with a focus on backend engineering, database design, and software architecture. -->
+
+**Full Stack Develope, building and contributing to software solutions.**
+
+`C#` · `.NET` · `JavaScript` · `Angular` · `SQL`
+
+<!-- <p align="center">
   <a href="https://linkedin.com/in/ahmed-elgohary-9023b9318">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
@@ -16,13 +25,9 @@
   </a>
 </p>
 
----
+--- -->
 
-### About
-
-Full Stack Developer specializing in **C#, ASP.NET Core, and Angular**. Interested in building reliable, maintainable applications with a focus on backend engineering, database design, and software architecture.
-
-### Technologies
+<!-- ### Technologies
 
 **Backend**
 
@@ -49,4 +54,4 @@ Full Stack Developer specializing in **C#, ASP.NET Core, and Angular**. Interest
 
 <p align="center">
   <i>Always learning. Always building.</i>
-</p>
+</p> -->
