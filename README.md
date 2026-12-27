@@ -22,10 +22,6 @@
 
 Full Stack Developer specializing in **C#, ASP.NET Core, and Angular**. Interested in building reliable, maintainable applications with a focus on backend engineering, database design, and software architecture.
 
-- 🎓 ITI Graduate – Full Stack Web Development Using .NET
-- ⚙️ Focused on REST APIs, clean code, and software architecture
-- 🌱 Continuously learning and improving my engineering skills
-
 ### Technologies
 
 **Backend**
